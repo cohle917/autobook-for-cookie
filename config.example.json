@@ -1,0 +1,11 @@
+{
+  "mode": "preview",
+  "model": "deepseek-flash",
+  "threshold": 500,
+  "exactSeconds": 60,
+  "similarMinutes": 5,
+  "variableCategories": false,
+  "vision": true,
+  "trustImage": false,
+  "rules": []
+}

@@ -1,0 +1,12 @@
+{
+  "name": "apple-auto",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build.js",
+    "test": "node --test test/*.test.js",
+    "check": "node tools/build.js --check && node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

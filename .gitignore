@@ -1,0 +1,10 @@
+config.json
+node_modules/
+/AutoBook-*.zip
+.env
+.env.*
+state.json
+AutoBook-last-scan.json
+AutoBook-v1/
+/local-backup/
+/*.shortcut
