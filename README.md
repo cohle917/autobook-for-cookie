@@ -1,4 +1,6 @@
-# AutoBook · 自动记账
+# AutoBook for Cookie · Cookie 记账自动记账
+
+> **专为 [Cookie 记账](https://apps.apple.com/cn/app/id1559943673) iOS App 适配。** 写入依赖 Cookie 在快捷指令中提供的「自定义记账」操作和它的分类对象，不适用于 iCost 等其他记账 App。不需要 Cookie 的 AI 记账会员，识别用你自己的 DeepSeek API Key。
 
 在 iPhone 上打开微信、支付宝或电商订单的单笔交易详情，运行「自动记账」快捷指令。快捷指令截屏并在本机识别文字，Scriptable 把截图和文字一起交给你的 DeepSeek API（`deepseek-flash`）提取金额、日期、分类和备注，再用本机文字核对模型读出的金额、时间和商户，最后交给 Cookie 记账的「自定义记账」创建记录。
 

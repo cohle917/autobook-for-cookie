@@ -1,5 +1,5 @@
 {
-  "name": "apple-auto",
+  "name": "autobook-for-cookie",
   "private": true,
   "scripts": {
     "build": "node tools/build.js",
